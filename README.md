@@ -6,10 +6,6 @@
 
 Currently strengthening my technical skills through hands-on projects and continuous learning.
 
-### 🚀 What I'm Working On
-
-- **Personal Inflation Tracker:** Building a Python application that extracts grocery data from receipts and tracks personal price changes against official CPI data.
-- **Intelligent Fraud Detection System:** Developing a machine learning system using XGBoost to identify potentially fraudulent transactions, supported by a FastAPI backend.
 
 ### 🛠️ Technical Skills & Interests
 
