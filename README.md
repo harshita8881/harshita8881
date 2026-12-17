@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi, I'm Harshita! 👋
 
 🎓 Third-year **Electronics and Instrumentation Engineering student at NIT Silchar**.
